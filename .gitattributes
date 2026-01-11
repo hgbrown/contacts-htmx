@@ -1,0 +1,26 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Kotlin
+*.kt text diff=kotlin
+*.kts text diff=kotlin
+
+# Java
+*.java text diff=java
+
+# Properties
+*.properties text
+
+# Gradle
+*.gradle text diff=kotlin
+*.gradle.kts text diff=kotlin
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+
+# Scripts
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Binary
+*.jar binary
+*.db binary
